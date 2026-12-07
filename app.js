@@ -96,7 +96,6 @@ function fitPuzzle() {
   gridEl.style.aspectRatio = `${width} / ${height}`;
   gridEl.style.width = `min(100%, calc((100dvh - 32px) * ${width} / ${height}))`;
   gridEl.style.height = "auto";
-  listEl.parentElement.style.height = `${gridEl.offsetHeight}px`;
 }
 
 function entriesIn(dir) {

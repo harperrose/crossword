@@ -39,203 +39,203 @@ window.PUZZLE = {
   "across": [
     {
       "n": 4,
-      "clue": "HOW OLD YOU ARE TURNING",
+      "clue": "How old you are turning",
       "letters": 9,
       "r": 2,
       "c": 3
     },
     {
       "n": 6,
-      "clue": "SHORT SUMMARY",
+      "clue": "Short summary",
       "letters": 8,
       "r": 2,
       "c": 23
     },
     {
       "n": 8,
-      "clue": "BIG DAY WHEN YOU FACE THE COMMITTEE",
+      "clue": "Big day when you face the committee",
       "letters": 7,
       "r": 2,
       "c": 33
     },
     {
       "n": 10,
-      "clue": "LINE DANCE",
+      "clue": "Line dance",
       "letters": 5,
       "r": 3,
       "c": 15
     },
     {
       "n": 12,
-      "clue": "PERSON WHO GUIDES YOU THROUGH THE DISSERTATION",
+      "clue": "Person who guides you through the dissertation",
       "letters": 7,
       "r": 4,
       "c": 24
     },
     {
       "n": 15,
-      "clue": "OPERA SOLO",
+      "clue": "Opera solo",
       "letters": 4,
       "r": 5,
       "c": 3
     },
     {
       "n": 16,
-      "clue": "GREEK LETTER, OR ARRIVAL GUESS",
+      "clue": "Greek letter, or arrival guess",
       "letters": 3,
       "r": 5,
       "c": 9
     },
     {
       "n": 20,
-      "clue": "PERFUME WOOD",
+      "clue": "Perfume wood",
       "letters": 3,
       "r": 6,
       "c": 22
     },
     {
       "n": 21,
-      "clue": "SONG I SENT EARLIER",
+      "clue": "Song i sent earlier",
       "letters": 19,
       "r": 7,
       "c": 2
     },
     {
       "n": 22,
-      "clue": "CARRIE BRADSHAW MOVIE WE BOTH REGRET",
+      "clue": "Carrie bradshaw movie we both regret",
       "letters": 12,
       "r": 8,
       "c": 27
     },
     {
       "n": 26,
-      "clue": "COOKIE WITH A TWIST-OFF TOP",
+      "clue": "Cookie with a twist-off top",
       "letters": 4,
       "r": 9,
       "c": 19
     },
     {
       "n": 27,
-      "clue": "TERM OF ENDEARMENT",
+      "clue": "Term of endearment",
       "letters": 4,
       "r": 10,
       "c": 1
     },
     {
       "n": 30,
-      "clue": "HERB-AND-SESAME BLEND",
+      "clue": "Herb-and-sesame blend",
       "letters": 6,
       "r": 12,
       "c": 17
     },
     {
       "n": 32,
-      "clue": "COMEDIC BOOK YOU GOT ME",
+      "clue": "Comedic book you got me",
       "letters": 8,
       "r": 12,
       "c": 34
     },
     {
       "n": 33,
-      "clue": "AMBIENT MUSIC PIONEER",
+      "clue": "Ambient music pioneer",
       "letters": 3,
       "r": 13,
       "c": 22
     },
     {
       "n": 37,
-      "clue": "SUMAC-AND-ONION CHICKEN SERVED ON TABOON BREAD",
+      "clue": "Sumac-and-onion chicken served on taboon bread",
       "letters": 8,
       "r": 16,
       "c": 0
     },
     {
       "n": 39,
-      "clue": "THE THIN MAN'S POOCH",
+      "clue": "The thin man's pooch",
       "letters": 4,
       "r": 16,
       "c": 12
     },
     {
       "n": 40,
-      "clue": "ADORABLE",
+      "clue": "Adorable",
       "letters": 4,
       "r": 16,
       "c": 19
     },
     {
       "n": 43,
-      "clue": "TERM OF ENDEARMENT IN ARABIC",
+      "clue": "Term of endearment in arabic",
       "letters": 6,
       "r": 17,
       "c": 22
     },
     {
       "n": 44,
-      "clue": "MOVIE WE SAW THAT WAS ACTUALLY GOOD",
+      "clue": "Movie we saw that was actually good",
       "letters": 19,
       "r": 19,
       "c": 0
     },
     {
       "n": 47,
-      "clue": "HERB-AND-SESAME BLEND",
+      "clue": "Herb-and-sesame blend",
       "letters": 6,
       "r": 19,
       "c": 23
     },
     {
       "n": 49,
-      "clue": "TITLE YOU WILL EARN SOON",
+      "clue": "Title you will earn soon",
       "letters": 2,
       "r": 21,
       "c": 5
     },
     {
       "n": 51,
-      "clue": "OIL SOURCE IN THE MEDITERRANEAN",
+      "clue": "Oil source in the mediterranean",
       "letters": 5,
       "r": 22,
       "c": 20
     },
     {
       "n": 52,
-      "clue": "WOOF",
+      "clue": "Woof",
       "letters": 5,
       "r": 23,
       "c": 9
     },
     {
       "n": 54,
-      "clue": "DAY IT IS",
+      "clue": "Day it is",
       "letters": 8,
       "r": 25,
       "c": 10
     },
     {
       "n": 55,
-      "clue": "EXPENSIVE HALF-SWEET TERM OF ENDEARMENT",
+      "clue": "Expensive half-sweet term of endearment",
       "letters": 5,
       "r": 27,
       "c": 7
     },
     {
       "n": 57,
-      "clue": "PORT CITY FAMOUS FOR ITS ORANGES",
+      "clue": "Port city famous for its oranges",
       "letters": 5,
       "r": 28,
       "c": 12
     },
     {
       "n": 58,
-      "clue": "SOMETHING YOU'RE JEALOUS OF",
+      "clue": "Something you're jealous of",
       "letters": 12,
       "r": 31,
       "c": 9
     },
     {
       "n": 59,
-      "clue": "\"GOD WILLING\"",
+      "clue": "\"God willing\"",
       "letters": 9,
       "r": 33,
       "c": 6
@@ -244,245 +244,245 @@ window.PUZZLE = {
   "down": [
     {
       "n": 1,
-      "clue": "CITRUS PEEL, OR ENTHUSIASM",
+      "clue": "Citrus peel, or enthusiasm",
       "letters": 4,
       "r": 0,
       "c": 9
     },
     {
       "n": 2,
-      "clue": "CLARIFIED BUTTER",
+      "clue": "Clarified butter",
       "letters": 4,
       "r": 0,
       "c": 19
     },
     {
       "n": 3,
-      "clue": "CHECKERED SCARF, SPELLED ANOTHER WAY",
+      "clue": "Checkered scarf, spelled another way",
       "letters": 8,
       "r": 1,
       "c": 5
     },
     {
       "n": 5,
-      "clue": "HOME OF THE FAMOUS KNAFEH",
+      "clue": "Home of the famous knafeh",
       "letters": 6,
       "r": 2,
       "c": 16
     },
     {
       "n": 7,
-      "clue": "DAYS UNTIL I SEE YOU",
+      "clue": "Days until i see you",
       "letters": 5,
       "r": 2,
       "c": 30
     },
     {
       "n": 8,
-      "clue": "POET MAHMOUD ___",
+      "clue": "Poet mahmoud ___",
       "letters": 7,
       "r": 2,
       "c": 33
     },
     {
       "n": 9,
-      "clue": "___ CHEF",
+      "clue": "___ Chef",
       "letters": 4,
       "r": 2,
       "c": 38
     },
     {
       "n": 11,
-      "clue": "TRADITIONAL PALESTINIAN EMBROIDERY",
+      "clue": "Traditional palestinian embroidery",
       "letters": 7,
       "r": 4,
       "c": 11
     },
     {
       "n": 12,
-      "clue": "MY FAVORITE GOOD BOY",
+      "clue": "My favorite good boy",
       "letters": 8,
       "r": 4,
       "c": 24
     },
     {
       "n": 13,
-      "clue": "\"TO YOUR HEALTH,\" SAID AT THE TABLE",
+      "clue": "\"To your health,\" said at the table",
       "letters": 7,
       "r": 4,
       "c": 28
     },
     {
       "n": 14,
-      "clue": "TANGY RED SPICE",
+      "clue": "Tangy red spice",
       "letters": 5,
       "r": 4,
       "c": 35
     },
     {
       "n": 17,
-      "clue": "WARNING WAIL, OR THE HOTEL WHERE WE FIRST STAYED TOGETHER",
+      "clue": "Warning wail, or the hotel where we first stayed together",
       "letters": 5,
       "r": 6,
       "c": 8
     },
     {
       "n": 18,
-      "clue": "QUESTION I LOVE HEARING FROM YOU",
+      "clue": "Question i love hearing from you",
       "letters": 20,
       "r": 6,
       "c": 13
     },
     {
       "n": 19,
-      "clue": "OUR FIRST GETAWAY TOGETHER",
+      "clue": "Our first getaway together",
       "letters": 7,
       "r": 6,
       "c": 20
     },
     {
       "n": 20,
-      "clue": "BUTTER SUBSTITUTE",
+      "clue": "Butter substitute",
       "letters": 4,
       "r": 6,
       "c": 22
     },
     {
       "n": 21,
-      "clue": "REFERENCE IN A FOOTNOTE",
+      "clue": "Reference in a footnote",
       "letters": 4,
       "r": 7,
       "c": 2
     },
     {
       "n": 23,
-      "clue": "ARABIC WORD FOR BACKGAMMON",
+      "clue": "Arabic word for backgammon",
       "letters": 5,
       "r": 8,
       "c": 32
     },
     {
       "n": 24,
-      "clue": "LENGTHY PAPER WITH A DEFENSE",
+      "clue": "Lengthy paper with a defense",
       "letters": 6,
       "r": 8,
       "c": 37
     },
     {
       "n": 25,
-      "clue": "MONEY",
+      "clue": "Money",
       "letters": 5,
       "r": 9,
       "c": 4
     },
     {
       "n": 28,
-      "clue": "UPSIDE-DOWN RICE DISH FLIPPED AT THE TABLE",
+      "clue": "Upside-down rice dish flipped at the table",
       "letters": 7,
       "r": 10,
       "c": 6
     },
     {
       "n": 29,
-      "clue": "SMOKY ROASTED GREEN WHEAT",
+      "clue": "Smoky roasted green wheat",
       "letters": 7,
       "r": 11,
       "c": 22
     },
     {
       "n": 31,
-      "clue": "ALMOST A PHD, INFORMALLY",
+      "clue": "Almost a phd, informally",
       "letters": 3,
       "r": 12,
       "c": 19
     },
     {
       "n": 34,
-      "clue": "THE DISH YOU'RE PROUDEST OF, PART ONE",
+      "clue": "The dish you're proudest of, part one",
       "letters": 12,
       "r": 14,
       "c": 3
     },
     {
       "n": 35,
-      "clue": "MY FAVORITE GOOEY CHEESE-AND-SYRUP DESSERT",
+      "clue": "My favorite gooey cheese-and-syrup dessert",
       "letters": 6,
       "r": 14,
       "c": 15
     },
     {
       "n": 36,
-      "clue": "CHECKERED SCARF",
+      "clue": "Checkered scarf",
       "letters": 6,
       "r": 14,
       "c": 27
     },
     {
       "n": 38,
-      "clue": "CANAL OR GREAT LAKE",
+      "clue": "Canal or great lake",
       "letters": 4,
       "r": 16,
       "c": 9
     },
     {
       "n": 41,
-      "clue": "ORAL EXAM, IN SOME COUNTRIES",
+      "clue": "Oral exam, in some countries",
       "letters": 4,
       "r": 16,
       "c": 25
     },
     {
       "n": 42,
-      "clue": "REVIEWER OF A PAPER",
+      "clue": "Reviewer of a paper",
       "letters": 4,
       "r": 17,
       "c": 11
     },
     {
       "n": 45,
-      "clue": "LUTE-LIKE INSTRUMENT",
+      "clue": "Lute-like instrument",
       "letters": 3,
       "r": 19,
       "c": 1
     },
     {
       "n": 46,
-      "clue": "MASONIC GROUP WITH A DOG CONNECTION",
+      "clue": "Masonic group with a dog connection",
       "letters": 8,
       "r": 19,
       "c": 6
     },
     {
       "n": 48,
-      "clue": "SOOTHING PLANT",
+      "clue": "Soothing plant",
       "letters": 4,
       "r": 19,
       "c": 24
     },
     {
       "n": 50,
-      "clue": "GUMBO THICKENER",
+      "clue": "Gumbo thickener",
       "letters": 4,
       "r": 21,
       "c": 20
     },
     {
       "n": 53,
-      "clue": "\"LET'S GO!\" IN ARABIC",
+      "clue": "\"Let's go!\" in arabic",
       "letters": 5,
       "r": 24,
       "c": 16
     },
     {
       "n": 54,
-      "clue": "THE DISH YOU'RE PROUDEST OF, PART TWO",
+      "clue": "The dish you're proudest of, part two",
       "letters": 10,
       "r": 25,
       "c": 10
     },
     {
       "n": 56,
-      "clue": "PLACE FOR EXPERIMENTS",
+      "clue": "Place for experiments",
       "letters": 3,
       "r": 27,
       "c": 13
