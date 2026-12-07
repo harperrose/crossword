@@ -59,15 +59,6 @@ entries.forEach((entry) => {
   entry.n = numberAt.get(`${r},${c}`);
 });
 
-entries.forEach((entry) => {
-  if (!entry.answer) return;
-  entry.cells.forEach(([r, c], index) => {
-    const letter = entry.answer[index];
-    if (!letter) return;
-    if (!letters[r][c] || letters[r][c] === letter) letters[r][c] = letter;
-  });
-});
-
 let direction = "across";
 let active = null;
 const cellEls = [];
@@ -107,8 +98,21 @@ function renderGrid() {
   });
 }
 
-function fitClueList() {
-  listEl.parentElement.style.height = `${gridEl.offsetHeight}px`;
+function fitPuzzle() {
+  const stage = gridEl.closest(".stage");
+  const gap = 16;
+  const clueMin = Math.min(340, Math.max(220, stage.clientWidth * 0.28));
+  const availW = stage.clientWidth - gap - clueMin;
+  const availH = stage.clientHeight;
+  const cell = Math.max(
+    4,
+    Math.floor(Math.min((availW - (width + 1)) / width, (availH - (height + 1)) / height))
+  );
+  const gridW = cell * width + (width + 1);
+  const gridH = cell * height + (height + 1);
+  gridEl.style.width = `${gridW}px`;
+  gridEl.style.height = `${gridH}px`;
+  listEl.parentElement.style.height = `${gridH}px`;
 }
 
 function entriesIn(dir) {
@@ -236,7 +240,7 @@ function erase() {
 
 function saveProgress() {
   try {
-    localStorage.setItem("crossword-letters", JSON.stringify(letters.map((row) => row.join(""))));
+    localStorage.setItem("crossword-progress", JSON.stringify(letters.map((row) => row.join(""))));
   } catch (error) {
     /* private mode can block storage */
   }
@@ -244,7 +248,7 @@ function saveProgress() {
 
 function loadProgress() {
   try {
-    const raw = localStorage.getItem("crossword-letters");
+    const raw = localStorage.getItem("crossword-progress");
     return raw ? JSON.parse(raw) : null;
   } catch (error) {
     return null;
@@ -262,6 +266,12 @@ function setDirection(next) {
 
 acrossTab.addEventListener("click", () => setDirection("across"));
 downTab.addEventListener("click", () => setDirection("down"));
+
+keycatch.addEventListener("input", () => {
+  const char = keycatch.value.replace(/[^a-z]/gi, "").slice(-1);
+  keycatch.value = "";
+  if (char) typeLetter(char);
+});
 
 document.addEventListener("keydown", (event) => {
   if (!active) return;
@@ -288,10 +298,10 @@ document.addEventListener("keydown", (event) => {
 renderGrid();
 renderClues();
 paint();
-fitClueList();
-window.addEventListener("resize", fitClueList);
+fitPuzzle();
+window.addEventListener("resize", fitPuzzle);
 
 document.getElementById("open").addEventListener("click", () => {
   document.getElementById("gate").hidden = true;
-  fitClueList();
+  fitPuzzle();
 });
