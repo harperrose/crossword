@@ -2,7 +2,7 @@
   --paper: #ffffff;
   --block: #d9d9d9;
   --block-hover: #d0d0d0;
-  --block-selected: #c8c8c8;
+  --block-selected: #c5e4ff;
   --ink: #1a1a1a;
   --meta: #767676;
   --track: #e6e6e6;
@@ -31,6 +31,11 @@ button {
   color: inherit;
   appearance: none;
   -webkit-appearance: none;
+}
+
+::selection {
+  background: #2f6fed;
+  color: #ffffff;
 }
 
 .stage {
@@ -111,11 +116,11 @@ button {
 }
 
 .cell.in-word {
-  background: #ececec;
+  background: #c5e4ff;
 }
 
 .cell.active {
-  background: #2a2a2a;
+  background: #2f6fed;
   color: #ffffff;
 }
 
@@ -130,7 +135,7 @@ button {
 }
 
 .cell.active .num {
-  color: #dddddd;
+  color: #e7f1ff;
 }
 
 .cell .letter {
