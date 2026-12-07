@@ -49,8 +49,35 @@ button {
   min-width: 0;
 }
 
+.gate {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  background: #ffffff;
+}
+
+.gate[hidden] {
+  display: none;
+}
+
+#open {
+  background: #d9d9d9;
+  border: 0;
+  border-radius: 14px;
+  padding: 14px 36px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+}
+
+#open:hover {
+  background: #d0d0d0;
+}
+
 .grid-slot,
-.gif-slot,
 .clue {
   background: var(--block);
 }
@@ -107,7 +134,7 @@ button {
 }
 
 .cell .letter {
-  font-size: clamp(9px, 1.5vw, 15px);
+  font-size: clamp(11px, 1.7vw, 16px);
   font-weight: 600;
   line-height: 1;
   text-transform: uppercase;
@@ -125,27 +152,11 @@ button {
   padding: 0;
 }
 
-.gif-slot {
-  width: 100%;
-  min-height: 160px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #222222;
-  font-size: 13px;
-  line-height: 1.2;
-  text-align: center;
-  padding: 20px 12px;
-}
-
-.gif-slot img {
-  width: min(220px, 72%);
-  height: auto;
-  display: block;
-}
-
 .clues {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
+  min-height: 0;
 }
 
 .direction {
@@ -179,6 +190,10 @@ button {
   display: flex;
   flex-direction: column;
   gap: 8px;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .clue {

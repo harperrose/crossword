@@ -1,6 +1,5 @@
 const puzzle = window.PUZZLE;
 const gridEl = document.getElementById("grid");
-const gifEl = document.getElementById("gif");
 const listEl = document.getElementById("clue-list");
 const acrossTab = document.getElementById("tab-across");
 const downTab = document.getElementById("tab-down");
@@ -60,6 +59,15 @@ entries.forEach((entry) => {
   entry.n = numberAt.get(`${r},${c}`);
 });
 
+entries.forEach((entry) => {
+  if (!entry.answer) return;
+  entry.cells.forEach(([r, c], index) => {
+    const letter = entry.answer[index];
+    if (!letter) return;
+    if (!letters[r][c] || letters[r][c] === letter) letters[r][c] = letter;
+  });
+});
+
 let direction = "across";
 let active = null;
 const cellEls = [];
@@ -99,16 +107,8 @@ function renderGrid() {
   });
 }
 
-function renderGif() {
-  gifEl.replaceChildren();
-  if (puzzle.gif) {
-    const img = document.createElement("img");
-    img.src = puzzle.gif;
-    img.alt = puzzle.gifLabel || "Happy birthday";
-    gifEl.append(img);
-    return;
-  }
-  gifEl.textContent = puzzle.gifLabel || "";
+function fitClueList() {
+  listEl.parentElement.style.height = `${gridEl.offsetHeight}px`;
 }
 
 function entriesIn(dir) {
@@ -286,6 +286,12 @@ document.addEventListener("keydown", (event) => {
 });
 
 renderGrid();
-renderGif();
 renderClues();
 paint();
+fitClueList();
+window.addEventListener("resize", fitClueList);
+
+document.getElementById("open").addEventListener("click", () => {
+  document.getElementById("gate").hidden = true;
+  fitClueList();
+});
