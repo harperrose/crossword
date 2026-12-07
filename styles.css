@@ -1,0 +1,185 @@
+:root {
+  --paper: #ffffff;
+  --block: #d9d9d9;
+  --block-hover: #d0d0d0;
+  --block-selected: #c8c8c8;
+  --ink: #1a1a1a;
+  --meta: #767676;
+  --track: #e6e6e6;
+  --chip: #cfcfcf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--paper);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.stage {
+  width: min(628px, calc(100% - 48px));
+  margin: 96px auto 64px;
+  display: grid;
+  grid-template-columns: minmax(0, 382fr) minmax(0, 232fr);
+  column-gap: 14px;
+  align-items: start;
+}
+
+.board {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.grid-slot,
+.gif-slot,
+.clue {
+  background: var(--block);
+}
+
+.grid-slot {
+  aspect-ratio: 1;
+  width: 100%;
+}
+
+.grid-slot.has-grid {
+  display: grid;
+  background: #111111;
+  gap: 0;
+}
+
+.cell {
+  background: #ffffff;
+  min-width: 0;
+  min-height: 0;
+}
+
+.cell.block {
+  background: #111111;
+}
+
+.gif-slot {
+  aspect-ratio: 382 / 147;
+  width: 100%;
+  display: grid;
+  place-items: center;
+  color: #222222;
+  font-size: 13px;
+  line-height: 1.2;
+  text-align: center;
+  padding: 12px;
+}
+
+.gif-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.clues {
+  min-width: 0;
+}
+
+.direction {
+  display: inline-flex;
+  align-items: center;
+  background: var(--track);
+  border-radius: 999px;
+  padding: 3px;
+  margin: 0 0 10px;
+}
+
+.direction button {
+  border: 0;
+  background: transparent;
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 13px;
+  line-height: 1.1;
+  font-weight: 500;
+  color: #3a3a3a;
+  cursor: pointer;
+}
+
+.direction button[aria-selected="true"] {
+  background: var(--chip);
+  color: #111111;
+  font-weight: 600;
+}
+
+.clue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.clue {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+  width: 100%;
+  min-height: 41px;
+  margin: 0;
+  padding: 6px 10px;
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.clue:hover {
+  background: var(--block-hover);
+}
+
+.clue[aria-pressed="true"] {
+  background: var(--block-selected);
+}
+
+.clue-text {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.clue-meta {
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--meta);
+}
+
+.clue:focus-visible,
+.direction button:focus-visible {
+  outline: 2px solid #111111;
+  outline-offset: 2px;
+}
+
+@media (max-width: 680px) {
+  .stage {
+    width: min(420px, calc(100% - 32px));
+    margin: 32px auto 48px;
+    grid-template-columns: 1fr;
+    row-gap: 28px;
+  }
+}

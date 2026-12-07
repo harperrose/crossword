@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Crossword</title>
+    <meta name="description" content="A crossword." />
+    <meta property="og:title" content="Crossword" />
+    <meta property="og:description" content="A crossword." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <section class="board" aria-label="Puzzle">
+        <div class="grid-slot" id="grid"></div>
+        <div class="gif-slot" id="gif"></div>
+      </section>
+      <section class="clues" aria-label="Clues">
+        <div class="direction" role="tablist" aria-label="Direction">
+          <button type="button" role="tab" id="tab-across" aria-selected="true" aria-controls="clue-list">
+            Across
+          </button>
+          <button type="button" role="tab" id="tab-down" aria-selected="false" aria-controls="clue-list">
+            Down
+          </button>
+        </div>
+        <div class="clue-list" id="clue-list" role="tabpanel" aria-labelledby="tab-across"></div>
+      </section>
+    </main>
+    <script src="puzzle.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
