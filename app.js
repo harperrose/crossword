@@ -39,24 +39,14 @@ const entries = [];
   });
 });
 
-const starts = [];
 entries.forEach((entry) => {
   entry.cells = cellsFor(entry);
-  if (!entry.cells.length) return;
-  const [r, c] = entry.cells[0];
-  let spot = starts.find((item) => item.r === r && item.c === c);
-  if (!spot) {
-    spot = { r, c };
-    starts.push(spot);
-  }
 });
-starts.sort((a, b) => a.r - b.r || a.c - b.c);
 const numberAt = new Map();
-starts.forEach((spot, index) => numberAt.set(`${spot.r},${spot.c}`, index + 1));
 entries.forEach((entry) => {
-  if (!entry.cells.length) return;
+  if (!entry.cells.length || entry.n == null) return;
   const [r, c] = entry.cells[0];
-  entry.n = numberAt.get(`${r},${c}`);
+  numberAt.set(`${r},${c}`, entry.n);
 });
 
 let direction = "across";
@@ -76,10 +66,13 @@ function renderGrid() {
     row.forEach((kind, c) => {
       const cell = document.createElement("div");
       cell.className = "cell";
-      cell.setAttribute("role", "gridcell");
       if (kind === "#") {
-        cell.classList.add("block");
+        cell.classList.add("void");
+        cell.setAttribute("aria-hidden", "true");
       } else {
+        cell.setAttribute("role", "gridcell");
+        if (!row[c + 1] || row[c + 1] !== ".") cell.classList.add("edge-right");
+        if (!rows[r + 1] || rows[r + 1][c] !== ".") cell.classList.add("edge-bottom");
         const num = numberAt.get(`${r},${c}`);
         if (num) {
           const badge = document.createElement("span");
@@ -181,7 +174,7 @@ function paint() {
   for (let r = 0; r < height; r += 1) {
     for (let c = 0; c < width; c += 1) {
       const cell = cellEls[r][c];
-      if (!cell || cell.classList.contains("block")) continue;
+      if (!cell || cell.classList.contains("block") || cell.classList.contains("void")) continue;
       cell.classList.remove("in-word", "active");
       const letter = cell.querySelector(".letter");
       if (letter) letter.textContent = letters[r][c];
@@ -231,7 +224,7 @@ function erase() {
 
 function saveProgress() {
   try {
-    localStorage.setItem("crossword-progress", JSON.stringify(letters.map((row) => row.join(""))));
+    localStorage.setItem("crossword-progress-v2", JSON.stringify(letters.map((row) => row.join(""))));
   } catch (error) {
     /* private mode can block storage */
   }
@@ -239,7 +232,7 @@ function saveProgress() {
 
 function loadProgress() {
   try {
-    const raw = localStorage.getItem("crossword-progress");
+    const raw = localStorage.getItem("crossword-progress-v2");
     return raw ? JSON.parse(raw) : null;
   } catch (error) {
     return null;

@@ -89,17 +89,17 @@ button {
 
 .grid-slot.has-grid {
   display: grid;
-  width: min(100%, calc((100dvh - 32px) * 23 / 21));
-  aspect-ratio: 23 / 21;
+  width: min(100%, calc((100dvh - 32px) * 42 / 35));
+  aspect-ratio: 42 / 35;
   height: auto;
-  background: #cfcfcf;
-  gap: 1px;
-  padding: 1px;
+  background: transparent;
+  gap: 0;
+  padding: 0;
 }
 
 .cell {
   position: relative;
-  background: #ffffff;
+  background: transparent;
   min-width: 0;
   min-height: 0;
   display: grid;
@@ -108,8 +108,27 @@ button {
   user-select: none;
 }
 
+.cell.void {
+  pointer-events: none;
+  cursor: default;
+}
+
+.cell:not(.void) {
+  background: #ffffff;
+  border-top: 1px solid #111111;
+  border-left: 1px solid #111111;
+}
+
+.cell.edge-right {
+  border-right: 1px solid #111111;
+}
+
+.cell.edge-bottom {
+  border-bottom: 1px solid #111111;
+}
+
 .cell.block {
-  background: #2a2a2a;
+  background: #111111;
   cursor: default;
 }
 
