@@ -67,6 +67,7 @@ function renderGrid() {
   gridEl.replaceChildren();
   gridEl.classList.add("has-grid");
   gridEl.style.gridTemplateColumns = `repeat(${width}, minmax(0, 1fr))`;
+  gridEl.style.gridTemplateRows = `repeat(${height}, minmax(0, 1fr))`;
   gridEl.setAttribute("role", "grid");
   gridEl.setAttribute("aria-label", "Crossword");
 
@@ -99,20 +100,10 @@ function renderGrid() {
 }
 
 function fitPuzzle() {
-  const stage = gridEl.closest(".stage");
-  const gap = 16;
-  const clueMin = Math.min(340, Math.max(220, stage.clientWidth * 0.28));
-  const availW = stage.clientWidth - gap - clueMin;
-  const availH = stage.clientHeight;
-  const cell = Math.max(
-    4,
-    Math.floor(Math.min((availW - (width + 1)) / width, (availH - (height + 1)) / height))
-  );
-  const gridW = cell * width + (width + 1);
-  const gridH = cell * height + (height + 1);
-  gridEl.style.width = `${gridW}px`;
-  gridEl.style.height = `${gridH}px`;
-  listEl.parentElement.style.height = `${gridH}px`;
+  gridEl.style.aspectRatio = `${width} / ${height}`;
+  gridEl.style.width = `min(100%, calc((100dvh - 32px) * ${width} / ${height}))`;
+  gridEl.style.height = "auto";
+  listEl.parentElement.style.height = `${gridEl.offsetHeight}px`;
 }
 
 function entriesIn(dir) {

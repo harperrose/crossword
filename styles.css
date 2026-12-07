@@ -16,13 +16,12 @@
 html,
 body {
   margin: 0;
-  height: 100%;
+  min-height: 100%;
   background: var(--paper);
 }
 
 body {
   padding: 16px;
-  overflow: hidden;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
@@ -42,18 +41,17 @@ button {
 
 .stage {
   width: 100%;
-  height: 100%;
+  min-height: calc(100dvh - 32px);
   margin: 0;
   display: grid;
-  grid-template-columns: auto minmax(220px, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 340px);
   column-gap: 16px;
   align-items: start;
 }
 
 .board {
   min-width: 0;
-  min-height: 0;
-  height: 100%;
+  height: calc(100dvh - 32px);
 }
 
 .gate {
@@ -89,12 +87,11 @@ button {
   background: var(--block);
 }
 
-.grid-slot {
-  width: 100%;
-}
-
 .grid-slot.has-grid {
   display: grid;
+  width: min(100%, calc((100dvh - 32px) * 23 / 21));
+  aspect-ratio: 23 / 21;
+  height: auto;
   background: #cfcfcf;
   gap: 1px;
   padding: 1px;
@@ -103,14 +100,12 @@ button {
 .cell {
   position: relative;
   background: #ffffff;
-  aspect-ratio: 1;
   min-width: 0;
   min-height: 0;
   display: grid;
   place-items: center;
   cursor: pointer;
   user-select: none;
-  container-type: size;
 }
 
 .cell.block {
@@ -131,7 +126,7 @@ button {
   position: absolute;
   top: 6%;
   left: 8%;
-  font-size: 22cqmin;
+  font-size: clamp(8px, 1.1vh, 13px);
   line-height: 1;
   color: #666666;
   pointer-events: none;
@@ -142,7 +137,7 @@ button {
 }
 
 .cell .letter {
-  font-size: 52cqmin;
+  font-size: clamp(13px, 2.4vh, 30px);
   font-weight: 600;
   line-height: 1;
   text-transform: uppercase;
